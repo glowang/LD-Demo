@@ -1,1 +1,2 @@
 launchdarkly-server-sdk==7.5.0
+colorama
